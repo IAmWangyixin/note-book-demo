@@ -1,0 +1,45 @@
+{'afrikaans': 'af', 'albanian': 'sq', 'amharic': 'am', 'arabic': 'ar', 'armenian': 'hy', 'assamese': 'as',
+ 'aymara': 'ay', 'azerbaijani': 'az', 'bambara': 'bm', 'basque': 'eu', 'belarusian': 'be', 'bengali': 'bn'
+, 'bhojpuri': 'bho', 'bosnian': 'bs', 'bulgarian': 'bg', 'catalan': 'ca', 'cebuano': 'ceb', 'chichewa': 'n
+y', 'chinese (simplified)': 'zh-CN', 'chinese (traditional)': 'zh-TW', 'corsican': 'co', 'croatian': 'hr',
+ 'czech': 'cs', 'danish': 'da', 'dhivehi': 'dv', 'dogri': 'doi', 'dutch': 'nl', 'english': 'en', 'esperant
+o': 'eo', 'estonian': 'et', 'ewe': 'ee', 'filipino': 'tl', 'finnish': 'fi', 'french': 'fr', 'frisian': 'fy
+', 'galician': 'gl', 'georgian': 'ka', 'german': 'de', 'greek': 'el', 'guarani': 'gn', 'gujarati': 'gu', '
+haitian creole': 'ht', 'hausa': 'ha', 'hawaiian': 'haw', 'hebrew': 'iw', 'hindi': 'hi', 'hmong': 'hmn', 'h
+ungarian': 'hu', 'icelandic': 'is', 'igbo': 'ig', 'ilocano': 'ilo', 'indonesian': 'id', 'irish': 'ga', 'it
+alian': 'it', 'japanese': 'ja', 'javanese': 'jw', 'kannada': 'kn', 'kazakh': 'kk', 'khmer': 'km', 'kinyarw
+anda': 'rw', 'konkani': 'gom', 'korean': 'ko', 'krio': 'kri', 'kurdish (kurmanji)': 'ku', 'kurdish (sorani
+)': 'ckb', 'kyrgyz': 'ky', 'lao': 'lo', 'latin': 'la', 'latvian': 'lv', 'lingala': 'ln', 'lithuanian': 'lt
+', 'luganda': 'lg', 'luxembourgish': 'lb', 'macedonian': 'mk', 'maithili': 'mai', 'malagasy': 'mg', 'malay
+': 'ms', 'malayalam': 'ml', 'maltese': 'mt', 'maori': 'mi', 'marathi': 'mr', 'meiteilon (manipuri)': 'mni- 'marathi': 'mr', 'meiteilon (manipuri)': 'mn              nepali': 'ne', 'norwegian': 'no', 'odia (oriya)
+i-Mtei', 'mizo': 'lus', 'mongolian': 'mn', 'myanmar': 'my',olish': 'pl', 'portuguese': 'pt', 'punjabi': 'p 'nepali': 'ne', 'norwegian': 'no', 'odia (or              moan': 'sm', 'sanskrit': 'sa', 'scots gaelic':
+iya)': 'or', 'oromo': 'om', 'pashto': 'ps', 'persian': 'fa'hona': 'sn', 'sindhi': 'sd', 'sinhala': 'si', ', 'polish': 'pl', 'portuguese': 'pt', 'punjab              : 'es', 'sundanese': 'su', 'swahili': 'sw', 'sw
+i': 'pa', 'quechua': 'qu', 'romanian': 'ro', 'russian': 'ru'telugu': 'te', 'thai': 'th', 'tigrinya': 'ti',', 'samoan': 'sm', 'sanskrit': 'sa', 'scots g              ak', 'ukrainian': 'uk', 'urdu': 'ur', 'uyghur':
+aelic': 'gd', 'sepedi': 'nso', 'serbian': 'sr', 'sesotho': hosa': 'xh', 'yiddish': 'yi', 'yoruba': 'yo', '': 'ms', 'malayalam': 'ml', 'maltese': 'mt', 'maori': 'mi', 'marathi': 'mr', 'meiteilon
+(manipuri)': 'mni-Mtei', 'mizo': 'lus', 'mongolian': 'mn', 'myanmar': 'my', 'nepali': 'n
+e', 'norwegian': 'no', 'odia (oriya)': 'or', 'oromo': 'om', 'pashto': 'ps', 'persian': '
+fa', 'polish': 'pl', 'portuguese': 'pt', 'punjabi': 'pa', 'quechua': 'qu', 'romanian': '
+ro', 'russian': 'ru', 'samoan': 'sm', 'sanskrit': 'sa', 'scots gaelic': 'gd', 'sepedi':
+'nso', 'serbian': 'sr', 'sesotho': 'st', 'shona': 'sn', 'sindhi': 'sd', 'sinhala': 'si',
+(manipuri)': 'mni-Mtei', 'mizo': 'lus', 'mongolian': 'mn', 'myanmar': 'my
+', 'nepali': 'ne', 'norwegian': 'no', 'odia (oriya)': 'or', 'oromo': 'om'
+, 'pashto': 'ps', 'persian': 'fa', 'polish': 'pl', 'portuguese': 'pt', 'p
+unjabi': 'pa', 'quechua': 'qu', 'romanian': 'ro', 'russian': 'ru', 'samoa
+n': 'sm', 'sanskrit': 'sa', 'scots gaelic': 'gd', 'sepedi': 'nso', 'serbi
+an': 'sr', 'sesotho': 'st', 'shona': 'sn', 'sindhi': 'sd', 'sinhala': 'si
+', 'slovak': 'sk', 'slovenian': 'sl', 'somali': 'so', 'spanish': 'es', 's
+undanese': 'su', 'swahili': 'sw', 'swedish': 'sv', 'tajik':unjabi': 'pa', 'quechua': 'qu', 'romanian': 'ro', 'russian': 'r
+u', 'samoan': 'sm', 'sanskrit': 'sa', 'scots gaelic': 'gd', 'se
+pedi': 'nso', 'serbian': 'sr', 'sesotho': 'st', 'shona': 'sn',
+'sindhi': 'sd', 'sinhala': 'si', 'slovak': 'sk', 'slovenian': '
+sl', 'somali': 'so', 'spanish': 'es', 'sundanese': 'su', 'swahi
+li': 'sw', 'swedish': 'sv', 'tajik': 'tg', 'tamil': 'ta', 'u', 'samoan': 'sm', 'sanskrit': 'sa', 'scots gaelic': 'gd',
+'sepedi': 'nso', 'serbian': 'sr', 'sesotho': 'st', 'shona':
+'sn', 'sindhi': 'sd', 'sinhala': 'si', 'slovak': 'sk', 'slova': 'ts', 'turkish': 'tr', 'turkmen': 'tk', 'twi': 'ak', '
+enian': 'sl', 'somali': 'so', 'spanish': 'es', 'sundanese':
+'su', 'swahili': 'sw', 'swedish': 'sv', 'tajik': 'tg', 'tamivie
+ 'sepedi': 'nso', 'serbian': 'sr', 'sesotho': 'st', 'shona': 'sn', 'sindhi': 'sd', 'sinhala': 'si', 'slovak': 'sk', 'slovenian':
+'sl', 'somali': 'so', 'spanish': 'es', 'sundanese': 'su', 'swahili': 'sw', 'swedish': 'sv', 'tajik': 'tg', 'tamil': 'ta', 'tatar'
+: 'tt', 'telugu': 'te', 'thai': 'th', 'tigrinya': 'ti', 'tsonga': 'ts', 'turkish': 'tr', 'turkmen': 'tk', 'twi': 'ak', 'ukrainian
+': 'uk', 'urdu': 'ur', 'uyghur': 'ug', 'uzbek': 'uz', 'vietnamese': 'vi', 'welsh': 'cy', 'xhosa': 'xh', 'yiddish': 'yi', 'yoruba'
+: 'yo', 'zulu': 'zu'}
