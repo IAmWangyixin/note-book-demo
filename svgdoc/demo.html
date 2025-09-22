@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG fill和fill-rule属性解析</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+        .example {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 20px;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+        .comparison {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-around;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 15px;
+            width: 300px;
+            text-align: center;
+        }
+        svg {
+            margin: 15px 0;
+            border: 1px dashed #ccc;
+        }
+        .code {
+            background-color: #f1f1f1;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: Consolas, Monaco, 'Andale Mono', monospace;
+            margin: 15px 0;
+            text-align: left;
+        }
+        .explanation {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .color-box {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border: 1px solid #999;
+        }
+        .none {
+            background-color: transparent;
+        }
+        .current {
+            background-color: currentColor;
+        }
+        .point {
+            width: 8px;
+            height: 8px;
+            background-color: #ff6b6b;
+            border-radius: 50%;
+            position: absolute;
+            transform: translate(-50%, -50%);
+        }
+        .point-label {
+            position: absolute;
+            font-size: 12px;
+            background: #ff6b6b;
+            color: white;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <h1>SVG中fill和fill-rule属性解析</h1>
+    
+    <div class="example">
+        <h2>fill属性解析</h2>
+        
+        <div class="comparison">
+            <div class="card">
+                <h3>fill="none"</h3>
+                <svg width="150" height="150" viewBox="0 0 150 150">
+                    <g id="页面" fill="none" fill-rule="evenodd">
+                        <circle cx="75" cy="75" r="60" stroke="#3498db" stroke-width="3"/>
+                        <rect x="55" y="55" width="40" height="40" stroke="#3498db" stroke-width="3"/>
+                    </g>
+                </svg>
+                <div class="code">
+                    &lt;g id="页面" fill="none" fill-rule="evenodd"&gt;
+                </div>
+                <p>图形没有填充色，只显示轮廓</p>
+            </div>
+            
+            <div class="card">
+                <h3>fill="currentColor"</h3>
+                <svg width="150" height="150" viewBox="0 0 150 150" style="color: #e74c3c;">
+                    <g id="编组" fill="currentColor" fill-rule="nonzero">
+                        <circle cx="75" cy="75" r="60"/>
+                        <rect x="55" y="55" width="40" height="40"/>
+                    </g>
+                </svg>
+                <div class="code">
+                    &lt;g id="编组" fill="currentColor" fill-rule="nonzero"&gt;
+                </div>
+                <p>图形使用当前颜色值(<span class="color-box current"></span>)填充</p>
+            </div>
+        </div>
+        
+        <div class="explanation">
+            <h3>fill属性说明：</h3>
+            <p><strong>fill="none"</strong>：表示图形不会被填充，只显示轮廓（如果有stroke属性）。</p>
+            <p><strong>fill="currentColor"</strong>：表示图形会使用当前的颜色值进行填充，这个颜色通常从父元素的color属性继承。</p>
+        </div>
+    </div>
+    
+    <div class="example">
+        <h2>fill-rule属性解析</h2>
+        
+        <div class="comparison">
+            <div class="card">
+                <h3>fill-rule="evenodd"</h3>
+                <svg width="150" height="150" viewBox="0 0 150 150">
+                    <g fill="#3498db" fill-rule="evenodd">
+                        <path d="M75 25 L135 125 L35 65 L115 65 L25 125 Z" />
+                    </g>
+                </svg>
+                <div class="code">
+                    fill-rule="evenodd"
+                </div>
+                <p>使用奇偶规则确定内部区域</p>
+            </div>
+            
+            <div class="card">
+                <h3>fill-rule="nonzero"</h3>
+                <svg width="150" height="150" viewBox="0 0 150 150">
+                    <g fill="#e74c3c" fill-rule="nonzero">
+                        <path d="M75 25 L135 125 L35 65 L115 65 L25 125 Z" />
+                    </g>
+                </svg>
+                <div class="code">
+                    fill-rule="nonzero"
+                </div>
+                <p>使用非零规则确定内部区域</p>
+            </div>
+        </div>
+        
+        <div class="explanation">
+            <h3>fill-rule属性说明：</h3>
+            <p><strong>fill-rule="evenodd"</strong>：使用奇偶规则。从点向任意方向发射射线，然后计算图形路径与射线相交的次数。如果交叉数为奇数，则点在内部；如果为偶数，则点在外部。</p>
+            <p><strong>fill-rule="nonzero"</strong>：使用非零规则。从点向任意方向发射射线，然后计算图形路径与射线相交的 winding number（缠绕数）。如果结果为非零，则点在内部；如果为零，则点在外部。</p>
+            <p>对于简单形状，两种规则通常产生相同的结果。但对于复杂交叉路径，结果可能不同。</p>
+        </div>
+    </div>
+    
+    <div class="example">
+        <h2>实际应用示例</h2>
+        
+        <div class="comparison">
+            <div class="card">
+                <h3>组合使用：fill="none" + fill-rule="evenodd"</h3>
+                <svg width="150" height="150" viewBox="0 0 150 150">
+                    <g id="页面" fill="none" fill-rule="evenodd" stroke="#3498db" stroke-width="3">
+                        <path d="M40,40 Q75,10 110,40 Q140,75 110,110 Q75,140 40,110 Q10,75 40,40 Z" />
+                        <path d="M60,60 Q75,45 90,60 Q105,75 90,90 Q75,105 60,90 Q45,75 60,60 Z" />
+                    </g>
+                </svg>
+                <div class="code">
+                    &lt;g id="页面" fill="none" fill-rule="evenodd"&gt;
+                </div>
+                <p>常用于轮廓图标，不填充但显示清晰的路径</p>
+            </div>
+            
+            <div class="card">
+                <h3>组合使用：fill="currentColor" + fill-rule="nonzero"</h3>
+                <svg width="150" height="150" viewBox="0 0 150 150" style="color: #27ae60;">
+                    <g id="编组" fill="currentColor" fill-rule="nonzero">
+                        <path d="M40,40 Q75,10 110,40 Q140,75 110,110 Q75,140 40,110 Q10,75 40,40 Z" />
+                        <path d="M60,60 Q75,45 90,60 Q105,75 90,90 Q75,105 60,90 Q45,75 60,60 Z" />
+                    </g>
+                </svg>
+                <div class="code">
+                    &lt;g id="编组" fill="currentColor" fill-rule="nonzero"&gt;
+                </div>
+                <p>常用于可主题化的图标，颜色可从CSS继承</p>
+            </div>
+        </div>
+        
+        <div class="explanation">
+            <h3>实际应用说明：</h3>
+            <p><strong>fill="none"</strong>通常与<strong>stroke</strong>属性一起使用，创建轮廓效果，适合制作图标和线条艺术。</p>
+            <p><strong>fill="currentColor"</strong>允许SVG继承周围文本的颜色，使得图标能够轻松适应不同的主题和颜色方案。</p>
+            <p><strong>fill-rule</strong>的选择取决于路径的复杂性和所需的填充效果。对于简单形状，两种规则差异不大，但对于复杂交叉路径，需要根据期望效果选择合适的规则。</p>
+        </div>
+    </div>
+
+    <script>
+        // 添加交互效果：点击显示点示例
+        document.querySelectorAll('.card svg').forEach(svg => {
+            svg.addEventListener('click', function() {
+                // 清除之前的点
+                const existingPoints = this.querySelectorAll('.point, .point-label');
+                existingPoints.forEach(point => point.remove());
+                
+                // 添加测试点
+                const points = [
+                    {x: 75, y: 40, label: '测试点'},
+                    {x: 75, y: 110, label: '测试点'}
+                ];
+                
+                points.forEach(point => {
+                    const pointEl = document.createElement('div');
+                    pointEl.className = 'point';
+                    pointEl.style.left = point.x + 'px';
+                    pointEl.style.top = point.y + 'px';
+                    this.appendChild(pointEl);
+                    
+                    const labelEl = document.createElement('div');
+                    labelEl.className = 'point-label';
+                    labelEl.textContent = point.label;
+                    labelEl.style.left = (point.x + 10) + 'px';
+                    labelEl.style.top = (point.y - 10) + 'px';
+                    this.appendChild(labelEl);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
